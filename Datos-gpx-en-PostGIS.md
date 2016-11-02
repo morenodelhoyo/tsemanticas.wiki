@@ -1,6 +1,6 @@
 He estado realizando algunas pruebas con los mapas osm y los datos gpx.
 * He conseguido cargar los mapas osm en postgis mediante la herramienta osm2pgsql. Esto parece haber funcionado bien.
-* He incluido datos gpx de una ruta (la de León-Formigal) con la herramienta gdal (og32ogr) y también parece que funciona bien.
+* He incluido datos gpx de una ruta (la de León-Formigal) con la herramienta gdal (ogr2ogr) y también parece que funciona bien.
 * El problema que encuentro hasta ahora es que no ha incluido el nombre de usuario, por tanto, no se podrían hacer consultas sobre usuarios
 * He instalado QGIS que permite seleccionar la Base de Datos donde se almacena todo lo anterior y permite visualizar los puntos, calles, etc.
 
