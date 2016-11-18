@@ -3,3 +3,4 @@
   1. https://archive.ics.uci.edu/ml/datasets/Taxi+Service+Trajectory+-+Prediction+Challenge,+ECML+PKDD+2015
 2. https://archive.ics.uci.edu/ml/datasets/GPS+Trajectories
  - Univ. of St. Andrews: http://uk.crawdad.org/
+ - Chris Whong: http://chriswhong.com/open-data/foil_nyc_taxi/
