@@ -1,13 +1,11 @@
 **Actualización 06/07/2017**
 Revisar para ir completando partes del proyecto:
 
-* Stop Points 
+* Stop Points  
+Se hace especial hincapié en el tema de si hay varios candidatos a "stop points", define algo llamado "stop regions".  http://www.sciencedirect.com/science/article/pii/S0022000015001348
 
-Se hace especial hincapié en el tema de si hay varios candidatos a "stop points", define algo llamado "stop regions". http://www.sciencedirect.com/science/article/pii/S0022000015001348
-
-* Generación de árboles de Recorridos 
-
-Pseudocódigo - http://ir.lib.ncku.edu.tw/retrieve/124222/Semantic+Trajectory+Mining+for+Location+Prediction.pdf
+* Generación de árboles de Recorridos  
+Pseudocódigo - http://ir.lib.ncku.edu.tw/retrieve/124222/Semantic+Trajectory+Mining+for+Location+Prediction.pdf  
 http://www.sciencedirect.com/science/article/pii/S0957417414000669
 
 A considerar si sobra tiempo
