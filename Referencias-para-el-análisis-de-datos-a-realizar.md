@@ -13,7 +13,7 @@ A considerar si sobra tiempo
 * Clustering de Rutas 
 
 En algunos análisis, simplemente se pregunta: "Encontrar/Agrupar las rutas parecidas". Una utilidad puede ser reconocer que usuarios hacen recorridos similares y luego ver si esos usuarios pueden tener algún rasgo común.
-Subcadena común mas larga (ver mí documentación)  gudmundssonEtal12
+Subcadena común mas larga: http://www.geo.uzh.ch/~plaube/pubs/gudmundssonEtal12.pdf  
 Algoritmo de DBSCAN https://link.springer.com/chapter/10.1007%2F978-3-642-21928-3_32
 
 * Predicción 
